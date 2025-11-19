@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Player Game</title>
+  <link rel="stylesheet" href="lobby.css">
+  
+</head>
+<body>
+     <div class="container">
+          <div class="title-container">
+               <h1 class="page-title">REGISTRATION PHASE</h1>
+          </div>     
+          <div class="player player1">
+               <h1 id="player1">PLAYER 1</h1>
+               <button type="button" id="logoutBtn1">Log out</button>
+          </div>
+          <div class="player player2">
+               <h1 id="player2">PLAYER 2</h1>
+               <button type="button" id="logoutBtn2">Log out</button>
+          </div>
+          <div class="play-button">
+               <button id="playBtn">PLAY</button>
+          </div>
+          <div id="popup1" class="popup">
+               <div class="popup-content">
+                    <div class="form-box">
+                         <h1>Συνδεθείτε</h1>
+                         <h2 id="player1">Player 1</h2>
+                         <form> 
+                              <div class="input-group">
+                                   <div class="input-field nameField" >
+                                        <i class="fa-solid fa-user"></i>
+                                        <input type="text" id="username1" placeholder="Username" name="username">
+                                   </div>
+                                        
+                                   <div class="input-field">
+                                        <i class="fa-solid fa-lock"></i>
+                                        <input type="password" id="password1" placeholder="Password" name="password">
+                                   </div>
+                                   <p>Δεν έχετε λογαργιασμό <a href="../SignUp/signUp.html" target="_blank">Φτιάξτε έναν</a></p>
+                              </div>
+                              <button type="button" id="registerBtn1" class="registerBtn">Register</button>
+                         </form>
+                    </div>
+               </div>
+          </div>
+          <div id="popup2" class="popup">
+               <div class="popup-content">
+                    <div class="form-box">
+                         <h1>Συνδεθείτε</h1>
+                         <h2 id="player2">Player 2</h2>
+                         <form> 
+                              <div class="input-group">
+                                   <div class="input-field nameField">
+                                        <i class="fa-solid fa-user"></i>
+                                        <input type="text" id="username2" placeholder="Username" name="username">
+                                   </div>
+                                        
+                                   <div class="input-field">
+                                        <i class="fa-solid fa-lock"></i>
+                                        <input type="password" id="password2" placeholder="Password" name="password">
+                                   </div>
+                                   <p>Δεν έχετε λογαργιασμό <a href="../SignUp/signUp.html" target="_blank">Φτιάξτε έναν</a></p>
+                              </div>
+                              <button type="button" id="registerBtn2" class="registerBtn">Register</button>
+                         </form>
+                    </div>
+               </div>
+          </div>
+     </div>
+<script src="lobby.js"></script>
+</body>
+</html>
